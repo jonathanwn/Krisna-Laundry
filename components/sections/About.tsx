@@ -6,10 +6,10 @@ interface AboutProps {
 }
 
 export function About({ businessInfo }: AboutProps) {
-  const address = businessInfo['address'] || '-';
-  const openHours = businessInfo['open_hours'] || '-';
-  const phone = businessInfo['wa_number'] || '-';
-  const formattedPhone = phone.replace(/^62/, '0'); // untuk display
+  const address = 'Jl. Patih Rumbih Barat - Perum. Citra Kirana No. 12';
+  const openHours = '07:00 - 20:00';
+  const phone = '6282115146439';
+  const formattedPhone = '0821 1514 6439';
 
   return (
     <section id="about" className="py-20 bg-primary-900 text-white relative overflow-hidden">
