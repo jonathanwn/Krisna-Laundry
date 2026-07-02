@@ -59,13 +59,17 @@ export function About({ businessInfo }: AboutProps) {
             </div>
           </div>
           
-          {/* Map Placeholder */}
-          <div className="bg-primary-800 rounded-3xl p-2 h-[400px] w-full shadow-2xl border border-primary-700/50 flex items-center justify-center text-primary-400">
-            {/* Nantinya bisa diganti dengan iframe Google Maps sungguhan */}
-            <div className="text-center">
-              <MapPin className="w-12 h-12 mx-auto mb-4 opacity-50" />
-              <p>Area Map Location</p>
-            </div>
+          {/* Map */}
+          <div className="bg-primary-800 rounded-3xl p-2 h-[400px] w-full shadow-2xl border border-primary-700/50 overflow-hidden">
+            <iframe
+              src="https://maps.app.goo.gl/ijnPmXDndS8pFtnh6"
+              width="100%"
+              height="100%"
+              style={{ border: 0, borderRadius: '1rem' }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
           </div>
 
         </div>
