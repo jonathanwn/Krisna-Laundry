@@ -9,6 +9,7 @@ export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
+    // Keep empty or remove if completely unneeded. Kept for safety if isScrolled is used elsewhere.
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
@@ -43,7 +44,7 @@ export function Navbar() {
   };
 
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white/80 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5'}`}>
+    <nav className="fixed top-0 w-full z-50 bg-white shadow-sm py-4">
       <div className="container mx-auto px-4 max-w-7xl">
         <div className="flex items-center justify-between">
           
