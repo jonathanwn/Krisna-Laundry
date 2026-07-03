@@ -12,7 +12,7 @@ export function Hero() {
       className="relative min-h-screen flex items-center pt-24 pb-20 overflow-hidden" 
       id="beranda"
       style={{
-        backgroundImage: 'url(/landingpage-laundry2.jpeg)',
+        backgroundImage: 'url(https://qxdstsxwakfrxusgpuvg.supabase.co/storage/v1/object/public/laundry-assets/landingpage-laundry2.jpeg)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundRepeat: 'no-repeat'

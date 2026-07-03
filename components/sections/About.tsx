@@ -65,7 +65,7 @@ export function About({ businessInfo }: AboutProps) {
           <div className="bg-primary-800 rounded-3xl p-2 h-[400px] w-full shadow-2xl border border-primary-700/50 overflow-hidden relative group">
             <a href="https://www.google.com/maps/place/2%C2%B032'24.0%22S+112%C2%B054'30.9%22E/@-2.5400007,112.9060003,870m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-2.5400007!4d112.9085752?hl=en&entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="block w-full h-full relative rounded-2xl overflow-hidden">
               <img 
-                src="/lokasi-laundry.jpeg" 
+                src="https://qxdstsxwakfrxusgpuvg.supabase.co/storage/v1/object/public/laundry-assets/lokasi-laundry.jpeg" 
                 alt="Lokasi Krisna Laundry" 
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
