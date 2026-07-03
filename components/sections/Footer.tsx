@@ -15,9 +15,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
           
           <div>
-            <h3 className="text-white text-xl font-bold mb-4">Krisna<span className="text-primary-500">Laundry</span></h3>
+            <div className="flex items-center gap-2 mb-4">
+              <img src="/Logo Krisna Laundry.png" alt="Krisna Laundry Logo" className="h-8 w-auto object-contain brightness-0 invert" />
+              <h3 className="text-white text-xl font-bold">Krisna<span className="text-primary-500">Laundry</span></h3>
+            </div>
             <p className="text-sm">
-              Solusi laundry profesional, bersih, dan cepat. Kami siap membantu mengatasi tumpukan cucian Anda setiap hari.
+              Solusi laundry sehari-hari, bersih, dan cepat. Kami siap membantu mengatasi tumpukan cucian Anda setiap hari.
             </p>
           </div>
           
@@ -46,9 +49,8 @@ export function Footer() {
           
         </div>
         
-        <div className="pt-8 border-t border-gray-800 text-sm text-center flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="pt-8 border-t border-gray-800 text-sm text-center flex justify-center items-center">
           <p>&copy; {currentYear} Krisna Laundry. Hak Cipta Dilindungi.</p>
-          <p>Dibuat dengan ❤️</p>
         </div>
       </div>
     </footer>
