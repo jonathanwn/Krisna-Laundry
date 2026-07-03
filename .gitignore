@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+echo "" >> .gitignore
+echo "# Internal documentation" >> .gitignore
+echo "CLAUDE.md" >> .gitignore
+echo "AGENTS.md" >> .gitignore
+echo "DESIGN.md" >> .gitignore
+echo "PRD_*.md" >> .gitignore
