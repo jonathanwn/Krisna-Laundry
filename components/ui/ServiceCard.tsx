@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 export interface ServiceCardProps {
   id: string;
@@ -13,13 +14,13 @@ export interface ServiceCardProps {
 export function ServiceCard({ name, description, duration, imageUrl }: ServiceCardProps) {
   const finalImageUrl = imageUrl?.startsWith('/') 
     ? `https://qxdstsxwakfrxusgpuvg.supabase.co/storage/v1/object/public/laundry-assets${imageUrl}`
-    : imageUrl;
+    : (imageUrl || '');
 
   return (
     <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group flex flex-col h-full w-full min-w-[280px] md:min-w-[320px] snap-center">
       {imageUrl ? (
-        <div className="w-full h-48 bg-gray-100 rounded-xl mb-6 overflow-hidden flex-shrink-0">
-          <img src={finalImageUrl} alt={name} className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+        <div className="w-full h-48 bg-gray-100 rounded-xl mb-6 overflow-hidden flex-shrink-0 relative">
+          <Image src={finalImageUrl} alt={name} fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="object-cover object-center group-hover:scale-105 transition-transform duration-500" />
         </div>
       ) : (
         <div className="w-full h-48 bg-gray-50 rounded-xl mb-6 flex flex-col items-center justify-center text-gray-300 flex-shrink-0 border border-gray-100 border-dashed">

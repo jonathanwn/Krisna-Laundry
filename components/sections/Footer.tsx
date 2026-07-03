@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -16,8 +17,8 @@ export function Footer() {
           
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <img src="/Logo Krisna Laundry.png" alt="Krisna Laundry Logo" className="h-8 w-auto object-contain brightness-0 invert" />
-              <h3 className="text-white text-xl font-bold">Krisna<span className="text-primary-500">Laundry</span></h3>
+              <Image src="/Logo Krisna Laundry.png" alt="Krisna Laundry Logo" width={150} height={32} className="h-8 w-auto object-contain brightness-0 invert" />
+              <span className="text-white text-xl font-bold block">Krisna<span className="text-primary-500">Laundry</span></span>
             </div>
             <p className="text-sm">
               Solusi laundry sehari-hari, bersih, dan cepat. Kami siap membantu mengatasi tumpukan cucian Anda setiap hari.
@@ -25,7 +26,7 @@ export function Footer() {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-4">Navigasi Cepat</h4>
+            <h3 className="text-white font-semibold mb-4">Navigasi Cepat</h3>
             <ul className="space-y-2 text-sm">
               <li><button onClick={() => scrollTo('services')} className="hover:text-primary-400 transition-colors">Layanan</button></li>
               <li><button onClick={() => scrollTo('pricing')} className="hover:text-primary-400 transition-colors">Harga</button></li>
@@ -35,7 +36,7 @@ export function Footer() {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-4">Butuh Bantuan?</h4>
+            <h3 className="text-white font-semibold mb-4">Butuh Bantuan?</h3>
             <p className="text-sm mb-4">
               Punya pertanyaan seputar layanan kami? Jangan ragu untuk menghubungi admin kami.
             </p>

@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { MapPin, Clock, Phone } from 'lucide-react';
 
 interface AboutProps {
@@ -32,7 +33,7 @@ export function About({ businessInfo }: AboutProps) {
                   <MapPin className="text-primary-300" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Lokasi Kami</h4>
+                  <h3 className="font-semibold text-lg mb-1">Lokasi Kami</h3>
                   <a href="https://www.google.com/maps/place/2%C2%B032'24.0%22S+112%C2%B054'30.9%22E/@-2.5400007,112.9060003,870m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-2.5400007!4d112.9085752?hl=en&entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="text-primary-200 hover:text-white transition-colors hover:underline decoration-primary-400/50 underline-offset-4">
                     {address}
                   </a>
@@ -44,7 +45,7 @@ export function About({ businessInfo }: AboutProps) {
                   <Clock className="text-primary-300" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Jam Operasional</h4>
+                  <h3 className="font-semibold text-lg mb-1">Jam Operasional</h3>
                   <p className="text-primary-200">{openHours}</p>
                 </div>
               </div>
@@ -54,7 +55,7 @@ export function About({ businessInfo }: AboutProps) {
                   <Phone className="text-primary-300" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg mb-1">Hubungi Kami</h4>
+                  <h3 className="font-semibold text-lg mb-1">Hubungi Kami</h3>
                   <p className="text-primary-200">{formattedPhone}</p>
                 </div>
               </div>
@@ -64,10 +65,12 @@ export function About({ businessInfo }: AboutProps) {
           {/* Map */}
           <div className="bg-primary-800 rounded-3xl p-2 h-[400px] w-full shadow-2xl border border-primary-700/50 overflow-hidden relative group">
             <a href="https://www.google.com/maps/place/2%C2%B032'24.0%22S+112%C2%B054'30.9%22E/@-2.5400007,112.9060003,870m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-2.5400007!4d112.9085752?hl=en&entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" className="block w-full h-full relative rounded-2xl overflow-hidden">
-              <img 
+              <Image 
                 src="https://qxdstsxwakfrxusgpuvg.supabase.co/storage/v1/object/public/laundry-assets/lokasi-laundry.jpeg" 
                 alt="Lokasi Krisna Laundry" 
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
                 <div className="bg-white text-primary-900 px-6 py-3 rounded-full font-semibold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-4 group-hover:translate-y-0 duration-300 flex items-center gap-2">
