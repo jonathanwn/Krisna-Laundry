@@ -60,9 +60,9 @@ export default async function Home() {
 
   // Format pricing items
   const pricingItems: PricingItem[] = (pricingData || []).map(p => {
-    // @ts-ignore - Supabase join type might be complex
+    // @ts-expect-error - Supabase join type might be complex
     const serviceName = p.services?.name || 'Unknown';
-    // @ts-ignore
+    // @ts-expect-error - Supabase join type might be complex
     const durationEstimate = p.services?.duration_estimate || '-';
 
     return {
@@ -70,7 +70,7 @@ export default async function Home() {
       service_id: p.service_id,
       service_name: serviceName,
       package_name: p.package_name,
-      pricing_type: p.pricing_type as any,
+      pricing_type: p.pricing_type as 'kiloan' | 'paketan' | 'satuan',
       price: p.price,
       unit: p.unit,
       allow_quantity: p.allow_quantity,
